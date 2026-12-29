@@ -33,4 +33,5 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Fixed
 
 - `probebench plot` now groups equal scores at one threshold so precision-recall
-  curves and average precision no longer depend on the order of tied examples.
+  curves and average precision no longer depend on the order of tied examples
+  ([#2](https://github.com/birdnet-team/probeBench/pull/2)).
